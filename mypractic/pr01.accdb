@@ -1,0 +1,12 @@
+name = "Tom"  # определение переменной name
+print(name)   # вывод значения переменной name на консоль
+isMarried = False
+print(isMarried)  # False
+
+isAlive = True
+print(isAlive)  # True
+age = 21
+print("Возраст:", age)  # Возраст: 21
+
+count = 15
+print("Количество:", count)  # Количество: 15
